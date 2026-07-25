@@ -1,6 +1,5 @@
 # 💫 About Me:
-🔭 RPA developer focused on Typescript, Javascript, NodeJs for the development of RPA solutions
-(Robotic Process Automation).
+🔭 Backend Developer focused on Node.js, TypeScript, and Express/NestJS for building APIs, microservices, and scalable backend solutions.
 
 
 # 💻 Tech Stack:
